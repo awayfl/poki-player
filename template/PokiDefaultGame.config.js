@@ -46,6 +46,16 @@ module.exports = {
 	
 	rt_progressParserWeigth: 1,	// 	weight of parser in reporter - can be ommited or set to 0 aswell
 
+	// optional preloader features - all off by default
+	rt_preloader: null,		// animated preloader (doors, car and progress map) shown over the splash, eg:
+							// { gameSlug: "bad-ice-cream", gameIcon: true, gameTitle: true }
+							//	- gameSlug: poki game slug used to fetch the icon and title from poki servers
+							//	- gameIcon: show the game icon from poki servers
+							//	- gameTitle: show the game title from poki servers
+	rt_bumpers: null,		// desktop page background image (path in the output folder), eg "assets/poki-nitrome_border.png"
+	rt_splashFit: null,		// css background-size of the splash image, eg "contain" (template default is "cover")
+	rt_splashFade: 0,		// splash fade-out time in seconds
+
 	// properties for progress bar
 	rt_progress: {
 		direction: "lr", //	lr, td

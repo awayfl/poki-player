@@ -1,0 +1,575 @@
+<DOMDocument xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://ns.adobe.com/xfl/2008/" width="1280" height="720" frameRate="30" currentTimeline="1" xflVersion="23.0" creatorInfo="Adobe Animate" platform="Macintosh" versionInfo="Saved by Animate Macintosh 24.0 build 40" majorVersion="24" buildNumber="40" pixelSnap="true" snapAlign="false" objectsSnapTo="false" viewAngle3D="100.925968316201" vanishingPoint3DX="640" vanishingPoint3DY="360" nextSceneIdentifier="2" playOptionsPlayLoop="false" playOptionsPlayPages="false" playOptionsPlayFrameActions="false" filetypeGUID="DD0DDBBF-5BEF-45B2-9F24-A3048D2A676F" fileGUID="73F8A232502645A2960D55C9C85749F7">
+     <folders>
+          <DOMFolderItem name="skin_source2.psd Asset" itemID="673d193b-000000ed" isExpanded="true"/>
+          <DOMFolderItem name="skin_source2.psd Asset/analogue stick" itemID="673d193b-00000150" isExpanded="true"/>
+          <DOMFolderItem name="skin_source2.psd Asset/big button" itemID="673d193b-000000f8" isExpanded="true"/>
+          <DOMFolderItem name="skin_source2.psd Asset/dpad" itemID="673d193b-00000117"/>
+          <DOMFolderItem name="skin_source2.psd Asset/home button" itemID="673d193b-00000109" isExpanded="true"/>
+          <DOMFolderItem name="skin_source2.psd Asset/hpad" itemID="673d193b-00000136" isExpanded="true"/>
+          <DOMFolderItem name="skin_source2.psd Asset/Nitrome branding" itemID="673d193b-00000102" isExpanded="true"/>
+          <DOMFolderItem name="skin_source2.psd Asset/pause button" itemID="673d193b-00000110"/>
+          <DOMFolderItem name="skin_source2.psd Asset/powered by Poki" itemID="673d193b-00000160"/>
+          <DOMFolderItem name="skin_source2.psd Asset/small button" itemID="673d193b-000000ee" isExpanded="true"/>
+          <DOMFolderItem name="skin_source2.psd Asset/vpad" itemID="673d193b-00000143" isExpanded="true"/>
+     </folders>
+     <media>
+          <DOMBitmapItem name="skin_source2.psd Asset/big button/_black_big" itemID="673d193b-00000101" sourceLastImported="1732057403" sourcePlatform="macintosh" allowSmoothing="true" originalCompressionType="lossless" quality="90" href="skin_source2.psd Asset/big button/_black_big" bitmapDataHRef="M 6 1732057403.dat" frameRight="1420" frameBottom="1420"/>
+          <DOMBitmapItem name="skin_source2.psd Asset/dpad/_black_dpad" itemID="673d193b-00000135" sourceLastImported="1732057403" sourcePlatform="macintosh" allowSmoothing="true" originalCompressionType="lossless" quality="90" href="skin_source2.psd Asset/dpad/_black_dpad" bitmapDataHRef="M 22 1732057403.dat" frameRight="2180" frameBottom="2180"/>
+          <DOMBitmapItem name="skin_source2.psd Asset/hpad/_black_hpad" itemID="673d193b-00000142" sourceLastImported="1732057403" sourcePlatform="macintosh" allowSmoothing="true" originalCompressionType="lossless" quality="90" href="skin_source2.psd Asset/hpad/_black_hpad" bitmapDataHRef="M 26 1732057403.dat" frameRight="2180" frameBottom="780"/>
+          <DOMBitmapItem name="skin_source2.psd Asset/small button/_black_small" itemID="673d193b-000000f7" sourceLastImported="1732057403" sourcePlatform="macintosh" allowSmoothing="true" originalCompressionType="lossless" quality="90" href="skin_source2.psd Asset/small button/_black_small" bitmapDataHRef="M 3 1732057403.dat" frameRight="1120" frameBottom="1120"/>
+          <DOMBitmapItem name="skin_source2.psd Asset/analogue stick/_black_stick" itemID="673d193b-0000015f" sourceLastImported="1732057403" sourcePlatform="macintosh" allowSmoothing="true" originalCompressionType="lossless" quality="90" href="skin_source2.psd Asset/analogue stick/_black_stick" bitmapDataHRef="M 35 1732057403.dat" frameRight="1980" frameBottom="1980"/>
+          <DOMBitmapItem name="skin_source2.psd Asset/vpad/_black_vpad" itemID="673d193b-0000014f" sourceLastImported="1732057403" sourcePlatform="macintosh" allowSmoothing="true" originalCompressionType="lossless" quality="90" href="skin_source2.psd Asset/vpad/_black_vpad" bitmapDataHRef="M 30 1732057403.dat" frameRight="780" frameBottom="2180"/>
+          <DOMBitmapItem name="skin_source2.psd Asset/big button/big" itemID="673d193b-000000fe" sourceLastImported="1732057403" sourcePlatform="macintosh" allowSmoothing="true" originalCompressionType="lossless" quality="90" href="skin_source2.psd Asset/big button/big" bitmapDataHRef="M 5 1732057403.dat" frameRight="1540" frameBottom="1620"/>
+          <DOMBitmapItem name="skin_source2.psd Asset/big button/big_down" itemID="673d193b-000000fb" sourceLastImported="1732057403" sourcePlatform="macintosh" allowSmoothing="true" originalCompressionType="lossless" quality="90" href="skin_source2.psd Asset/big button/big_down" bitmapDataHRef="M 4 1732057403.dat" frameRight="1540" frameBottom="1620"/>
+          <DOMBitmapItem name="skin_source2.psd Asset/dpad/dpad" itemID="673d193b-00000132" sourceLastImported="1732057403" sourcePlatform="macintosh" allowSmoothing="true" originalCompressionType="lossless" quality="90" href="skin_source2.psd Asset/dpad/dpad" bitmapDataHRef="M 21 1732057403.dat" frameRight="2300" frameBottom="2380"/>
+          <DOMBitmapItem name="skin_source2.psd Asset/dpad/dpad_0" itemID="673d193b-0000012f" sourceLastImported="1732057403" sourcePlatform="macintosh" allowSmoothing="true" originalCompressionType="lossless" quality="90" href="skin_source2.psd Asset/dpad/dpad_0" bitmapDataHRef="M 20 1732057403.dat" frameRight="2300" frameBottom="2380"/>
+          <DOMBitmapItem name="skin_source2.psd Asset/dpad/dpad_1" itemID="673d193b-0000012c" sourceLastImported="1732057403" sourcePlatform="macintosh" allowSmoothing="true" originalCompressionType="lossless" quality="90" href="skin_source2.psd Asset/dpad/dpad_1" bitmapDataHRef="M 19 1732057403.dat" frameRight="2300" frameBottom="2380"/>
+          <DOMBitmapItem name="skin_source2.psd Asset/dpad/dpad_2" itemID="673d193b-00000129" sourceLastImported="1732057403" sourcePlatform="macintosh" allowSmoothing="true" originalCompressionType="lossless" quality="90" href="skin_source2.psd Asset/dpad/dpad_2" bitmapDataHRef="M 18 1732057403.dat" frameRight="2300" frameBottom="2380"/>
+          <DOMBitmapItem name="skin_source2.psd Asset/dpad/dpad_3" itemID="673d193b-00000126" sourceLastImported="1732057403" sourcePlatform="macintosh" allowSmoothing="true" originalCompressionType="lossless" quality="90" href="skin_source2.psd Asset/dpad/dpad_3" bitmapDataHRef="M 17 1732057403.dat" frameRight="2300" frameBottom="2380"/>
+          <DOMBitmapItem name="skin_source2.psd Asset/dpad/dpad_4" itemID="673d193b-00000123" sourceLastImported="1732057403" sourcePlatform="macintosh" allowSmoothing="true" originalCompressionType="lossless" quality="90" href="skin_source2.psd Asset/dpad/dpad_4" bitmapDataHRef="M 16 1732057403.dat" frameRight="2300" frameBottom="2380"/>
+          <DOMBitmapItem name="skin_source2.psd Asset/dpad/dpad_5" itemID="673d193b-00000120" sourceLastImported="1732057403" sourcePlatform="macintosh" allowSmoothing="true" originalCompressionType="lossless" quality="90" href="skin_source2.psd Asset/dpad/dpad_5" bitmapDataHRef="M 15 1732057403.dat" frameRight="2300" frameBottom="2380"/>
+          <DOMBitmapItem name="skin_source2.psd Asset/dpad/dpad_6" itemID="673d193b-0000011d" sourceLastImported="1732057403" sourcePlatform="macintosh" allowSmoothing="true" originalCompressionType="lossless" quality="90" href="skin_source2.psd Asset/dpad/dpad_6" bitmapDataHRef="M 14 1732057403.dat" frameRight="2300" frameBottom="2380"/>
+          <DOMBitmapItem name="skin_source2.psd Asset/dpad/dpad_7" itemID="673d193b-0000011a" sourceLastImported="1732057403" sourcePlatform="macintosh" allowSmoothing="true" originalCompressionType="lossless" quality="90" href="skin_source2.psd Asset/dpad/dpad_7" bitmapDataHRef="M 13 1732057403.dat" frameRight="2300" frameBottom="2380"/>
+          <DOMBitmapItem name="skin_source2.psd Asset/home button/home" itemID="673d193b-0000010f" sourceLastImported="1732057403" sourcePlatform="macintosh" allowSmoothing="true" originalCompressionType="lossless" quality="90" href="skin_source2.psd Asset/home button/home" bitmapDataHRef="M 10 1732057403.dat" frameRight="920" frameBottom="1000"/>
+          <DOMBitmapItem name="skin_source2.psd Asset/home button/home_down" itemID="673d193b-0000010c" sourceLastImported="1732057403" sourcePlatform="macintosh" allowSmoothing="true" originalCompressionType="lossless" quality="90" href="skin_source2.psd Asset/home button/home_down" bitmapDataHRef="M 9 1732057403.dat" frameRight="920" frameBottom="1000"/>
+          <DOMBitmapItem name="skin_source2.psd Asset/hpad/hpad" itemID="673d193b-0000013f" sourceLastImported="1732057403" sourcePlatform="macintosh" allowSmoothing="true" originalCompressionType="lossless" quality="90" href="skin_source2.psd Asset/hpad/hpad" bitmapDataHRef="M 25 1732057403.dat" frameRight="2300" frameBottom="980"/>
+          <DOMBitmapItem name="skin_source2.psd Asset/hpad/hpad_0" itemID="673d193b-0000013c" sourceLastImported="1732057403" sourcePlatform="macintosh" allowSmoothing="true" originalCompressionType="lossless" quality="90" href="skin_source2.psd Asset/hpad/hpad_0" bitmapDataHRef="M 24 1732057403.dat" frameRight="2300" frameBottom="980"/>
+          <DOMBitmapItem name="skin_source2.psd Asset/hpad/hpad_1" itemID="673d193b-00000139" sourceLastImported="1732057403" sourcePlatform="macintosh" allowSmoothing="true" originalCompressionType="lossless" quality="90" href="skin_source2.psd Asset/hpad/hpad_1" bitmapDataHRef="M 23 1732057403.dat" frameRight="2300" frameBottom="980"/>
+          <DOMBitmapItem name="skin_source2.psd Asset/Nitrome branding/nitrome_full" itemID="673d193b-00000108" sourceLastImported="1732057403" sourcePlatform="macintosh" allowSmoothing="true" originalCompressionType="lossless" quality="90" href="skin_source2.psd Asset/Nitrome branding/nitrome_full" bitmapDataHRef="M 8 1732057403.dat" frameRight="2940" frameBottom="840"/>
+          <DOMBitmapItem name="skin_source2.psd Asset/Nitrome branding/nitrome_small" itemID="673d193b-00000105" sourceLastImported="1732057403" sourcePlatform="macintosh" allowSmoothing="true" originalCompressionType="lossless" quality="90" href="skin_source2.psd Asset/Nitrome branding/nitrome_small" bitmapDataHRef="M 7 1732057403.dat" frameRight="800" frameBottom="840"/>
+          <DOMBitmapItem name="skin_source2.psd Asset/pause button/pause" itemID="673d193b-00000116" sourceLastImported="1732057403" sourcePlatform="macintosh" allowSmoothing="true" originalCompressionType="lossless" quality="90" href="skin_source2.psd Asset/pause button/pause" bitmapDataHRef="M 12 1732057403.dat" frameRight="920" frameBottom="1000"/>
+          <DOMBitmapItem name="skin_source2.psd Asset/pause button/pause_down" itemID="673d193b-00000113" sourceLastImported="1732057403" sourcePlatform="macintosh" allowSmoothing="true" originalCompressionType="lossless" quality="90" href="skin_source2.psd Asset/pause button/pause_down" bitmapDataHRef="M 11 1732057403.dat" frameRight="920" frameBottom="1000"/>
+          <DOMBitmapItem name="skin_source2.psd Asset/powered by Poki/powered_by_poki_large" itemID="673d193b-00000169" sourceLastImported="1732057403" sourcePlatform="macintosh" allowSmoothing="true" useImportedJPEGData="false" compressionType="lossless" originalCompressionType="lossless" quality="90" href="skin_source2.psd Asset/powered by Poki/powered_by_poki_large" bitmapDataHRef="M 38 1732057403.dat" frameRight="2720" frameBottom="520"/>
+          <DOMBitmapItem name="skin_source2.psd Asset/powered by Poki/powered_by_Poki_medium" itemID="673d193b-00000166" sourceLastImported="1732057403" sourcePlatform="macintosh" allowSmoothing="true" originalCompressionType="lossless" quality="90" href="skin_source2.psd Asset/powered by Poki/powered_by_Poki_medium" bitmapDataHRef="M 37 1732057403.dat" frameRight="2160" frameBottom="440"/>
+          <DOMBitmapItem name="skin_source2.psd Asset/powered by Poki/powered_by_Poki_small" itemID="673d193b-00000163" sourceLastImported="1732057403" sourcePlatform="macintosh" allowSmoothing="true" originalCompressionType="lossless" quality="90" href="skin_source2.psd Asset/powered by Poki/powered_by_Poki_small" bitmapDataHRef="M 36 1732057403.dat" frameRight="2000" frameBottom="360"/>
+          <DOMBitmapItem name="skin_source2.psd Asset/small button/small" itemID="673d193b-000000f4" sourceLastImported="1732057403" sourcePlatform="macintosh" allowSmoothing="true" originalCompressionType="lossless" quality="90" href="skin_source2.psd Asset/small button/small" bitmapDataHRef="M 2 1732057403.dat" frameRight="1240" frameBottom="1320"/>
+          <DOMBitmapItem name="skin_source2.psd Asset/small button/small_down" itemID="673d193b-000000f1" sourceLastImported="1732057403" sourcePlatform="macintosh" allowSmoothing="true" originalCompressionType="lossless" quality="90" href="skin_source2.psd Asset/small button/small_down" bitmapDataHRef="M 1 1732057403.dat" frameRight="1240" frameBottom="1320"/>
+          <DOMBitmapItem name="skin_source2.psd Asset/analogue stick/stick" itemID="673d193b-0000015c" sourceLastImported="1732057403" sourcePlatform="macintosh" allowSmoothing="true" originalCompressionType="lossless" quality="90" href="skin_source2.psd Asset/analogue stick/stick" bitmapDataHRef="M 34 1732057403.dat" frameRight="1980" frameBottom="1980"/>
+          <DOMBitmapItem name="skin_source2.psd Asset/analogue stick/stick_bottom" itemID="673d193b-00000159" sourceLastImported="1732057403" sourcePlatform="macintosh" allowSmoothing="true" originalCompressionType="lossless" quality="90" href="skin_source2.psd Asset/analogue stick/stick_bottom" bitmapDataHRef="M 33 1732057403.dat" frameRight="1180" frameBottom="1180"/>
+          <DOMBitmapItem name="skin_source2.psd Asset/analogue stick/stick_hole" itemID="673d193b-00000153" sourceLastImported="1732057403" sourcePlatform="macintosh" allowSmoothing="true" originalCompressionType="lossless" quality="90" href="skin_source2.psd Asset/analogue stick/stick_hole" bitmapDataHRef="M 31 1732057403.dat" frameRight="1540" frameBottom="1620"/>
+          <DOMBitmapItem name="skin_source2.psd Asset/analogue stick/stick_shadow" itemID="673d193b-00000156" sourceLastImported="1732057403" sourcePlatform="macintosh" allowSmoothing="true" originalCompressionType="lossless" quality="90" href="skin_source2.psd Asset/analogue stick/stick_shadow" bitmapDataHRef="M 32 1732057403.dat" frameRight="1820" frameBottom="1820"/>
+          <DOMBitmapItem name="skin_source2.psd Asset/vpad/vpad" itemID="673d193b-0000014c" sourceLastImported="1732057403" sourcePlatform="macintosh" allowSmoothing="true" originalCompressionType="lossless" quality="90" href="skin_source2.psd Asset/vpad/vpad" bitmapDataHRef="M 29 1732057403.dat" frameRight="900" frameBottom="2380"/>
+          <DOMBitmapItem name="skin_source2.psd Asset/vpad/vpad_0" itemID="673d193b-00000149" sourceLastImported="1732057403" sourcePlatform="macintosh" allowSmoothing="true" originalCompressionType="lossless" quality="90" href="skin_source2.psd Asset/vpad/vpad_0" bitmapDataHRef="M 28 1732057403.dat" frameRight="900" frameBottom="2380"/>
+          <DOMBitmapItem name="skin_source2.psd Asset/vpad/vpad_1" itemID="673d193b-00000146" sourceLastImported="1732057403" sourcePlatform="macintosh" allowSmoothing="true" originalCompressionType="lossless" quality="90" href="skin_source2.psd Asset/vpad/vpad_1" bitmapDataHRef="M 27 1732057403.dat" frameRight="900" frameBottom="2380"/>
+     </media>
+     <timelines>
+          <DOMTimeline name="Scene 1" layerDepthEnabled="true">
+               <layers>
+                    <DOMLayer name="powered by Poki" color="#FF0000" autoNamed="false" layerType="folder"/>
+                    <DOMLayer name="powered_by_poki_large" color="#00FFFF" parentLayerIndex="0" current="true" isSelected="true" autoNamed="false">
+                         <frames>
+                              <DOMFrame index="0" keyMode="9728">
+                                   <elements>
+                                        <DOMBitmapInstance selected="true" libraryItemName="skin_source2.psd Asset/powered by Poki/powered_by_poki_large">
+                                             <matrix>
+                                                  <Matrix tx="367" ty="57"/>
+                                             </matrix>
+                                        </DOMBitmapInstance>
+                                   </elements>
+                              </DOMFrame>
+                         </frames>
+                    </DOMLayer>
+                    <DOMLayer name="powered_by_Poki_medium" color="#FF4F4F" parentLayerIndex="0" autoNamed="false">
+                         <frames>
+                              <DOMFrame index="0" keyMode="9728">
+                                   <elements>
+                                        <DOMBitmapInstance selected="true" libraryItemName="skin_source2.psd Asset/powered by Poki/powered_by_Poki_medium">
+                                             <matrix>
+                                                  <Matrix tx="395" ty="60"/>
+                                             </matrix>
+                                        </DOMBitmapInstance>
+                                   </elements>
+                              </DOMFrame>
+                         </frames>
+                    </DOMLayer>
+                    <DOMLayer name="powered_by_Poki_small" color="#669900" parentLayerIndex="0" autoNamed="false">
+                         <frames>
+                              <DOMFrame index="0" keyMode="9728">
+                                   <elements>
+                                        <DOMBitmapInstance selected="true" libraryItemName="skin_source2.psd Asset/powered by Poki/powered_by_Poki_small">
+                                             <matrix>
+                                                  <Matrix tx="403" ty="63"/>
+                                             </matrix>
+                                        </DOMBitmapInstance>
+                                   </elements>
+                              </DOMFrame>
+                         </frames>
+                    </DOMLayer>
+                    <DOMLayer name="analogue stick" color="#FF4F4F" autoNamed="false" layerType="folder"/>
+                    <DOMLayer name="_black_stick" color="#009999" parentLayerIndex="4" autoNamed="false">
+                         <frames>
+                              <DOMFrame index="0" keyMode="9728">
+                                   <elements>
+                                        <DOMBitmapInstance selected="true" libraryItemName="skin_source2.psd Asset/analogue stick/_black_stick">
+                                             <matrix>
+                                                  <Matrix tx="61" ty="198"/>
+                                             </matrix>
+                                        </DOMBitmapInstance>
+                                   </elements>
+                              </DOMFrame>
+                         </frames>
+                    </DOMLayer>
+                    <DOMLayer name="stick" color="#FF4FFF" parentLayerIndex="4" autoNamed="false">
+                         <frames>
+                              <DOMFrame index="0" keyMode="9728">
+                                   <elements>
+                                        <DOMBitmapInstance selected="true" libraryItemName="skin_source2.psd Asset/analogue stick/stick">
+                                             <matrix>
+                                                  <Matrix tx="61" ty="198"/>
+                                             </matrix>
+                                        </DOMBitmapInstance>
+                                   </elements>
+                              </DOMFrame>
+                         </frames>
+                    </DOMLayer>
+                    <DOMLayer name="stick_bottom" color="#FF800A" parentLayerIndex="4" autoNamed="false">
+                         <frames>
+                              <DOMFrame index="0" keyMode="9728">
+                                   <elements>
+                                        <DOMBitmapInstance selected="true" libraryItemName="skin_source2.psd Asset/analogue stick/stick_bottom">
+                                             <matrix>
+                                                  <Matrix tx="81" ty="220"/>
+                                             </matrix>
+                                        </DOMBitmapInstance>
+                                   </elements>
+                              </DOMFrame>
+                         </frames>
+                    </DOMLayer>
+                    <DOMLayer name="stick_shadow" color="#9933CC" parentLayerIndex="4" autoNamed="false">
+                         <frames>
+                              <DOMFrame index="0" keyMode="9728">
+                                   <elements>
+                                        <DOMBitmapInstance selected="true" libraryItemName="skin_source2.psd Asset/analogue stick/stick_shadow">
+                                             <matrix>
+                                                  <Matrix tx="65" ty="218"/>
+                                             </matrix>
+                                        </DOMBitmapInstance>
+                                   </elements>
+                              </DOMFrame>
+                         </frames>
+                    </DOMLayer>
+                    <DOMLayer name="stick_hole" color="#00FFFF" parentLayerIndex="4" autoNamed="false">
+                         <frames>
+                              <DOMFrame index="0" keyMode="9728">
+                                   <elements>
+                                        <DOMBitmapInstance selected="true" libraryItemName="skin_source2.psd Asset/analogue stick/stick_hole">
+                                             <matrix>
+                                                  <Matrix tx="72" ty="211"/>
+                                             </matrix>
+                                        </DOMBitmapInstance>
+                                   </elements>
+                              </DOMFrame>
+                         </frames>
+                    </DOMLayer>
+                    <DOMLayer name="vpad" color="#FF800A" autoNamed="false" layerType="folder"/>
+                    <DOMLayer name="_black_vpad" color="#669900" parentLayerIndex="10" autoNamed="false">
+                         <frames>
+                              <DOMFrame index="0" keyMode="9728">
+                                   <elements>
+                                        <DOMBitmapInstance selected="true" libraryItemName="skin_source2.psd Asset/vpad/_black_vpad">
+                                             <matrix>
+                                                  <Matrix tx="91" ty="195"/>
+                                             </matrix>
+                                        </DOMBitmapInstance>
+                                   </elements>
+                              </DOMFrame>
+                         </frames>
+                    </DOMLayer>
+                    <DOMLayer name="vpad" color="#FF0000" parentLayerIndex="10" autoNamed="false">
+                         <frames>
+                              <DOMFrame index="0" keyMode="9728">
+                                   <elements>
+                                        <DOMBitmapInstance selected="true" libraryItemName="skin_source2.psd Asset/vpad/vpad">
+                                             <matrix>
+                                                  <Matrix tx="88" ty="192"/>
+                                             </matrix>
+                                        </DOMBitmapInstance>
+                                   </elements>
+                              </DOMFrame>
+                         </frames>
+                    </DOMLayer>
+                    <DOMLayer name="vpad_0" color="#009999" parentLayerIndex="10" autoNamed="false">
+                         <frames>
+                              <DOMFrame index="0" keyMode="9728">
+                                   <elements>
+                                        <DOMBitmapInstance selected="true" libraryItemName="skin_source2.psd Asset/vpad/vpad_0">
+                                             <matrix>
+                                                  <Matrix tx="88" ty="192"/>
+                                             </matrix>
+                                        </DOMBitmapInstance>
+                                   </elements>
+                              </DOMFrame>
+                         </frames>
+                    </DOMLayer>
+                    <DOMLayer name="vpad_1" color="#FF4FFF" parentLayerIndex="10" autoNamed="false">
+                         <frames>
+                              <DOMFrame index="0" keyMode="9728">
+                                   <elements>
+                                        <DOMBitmapInstance selected="true" libraryItemName="skin_source2.psd Asset/vpad/vpad_1">
+                                             <matrix>
+                                                  <Matrix tx="88" ty="192"/>
+                                             </matrix>
+                                        </DOMBitmapInstance>
+                                   </elements>
+                              </DOMFrame>
+                         </frames>
+                    </DOMLayer>
+                    <DOMLayer name="hpad" color="#FF0000" autoNamed="false" layerType="folder"/>
+                    <DOMLayer name="_black_hpad" color="#9933CC" parentLayerIndex="15" autoNamed="false">
+                         <frames>
+                              <DOMFrame index="0" keyMode="9728">
+                                   <elements>
+                                        <DOMBitmapInstance selected="true" libraryItemName="skin_source2.psd Asset/hpad/_black_hpad">
+                                             <matrix>
+                                                  <Matrix tx="56" ty="230"/>
+                                             </matrix>
+                                        </DOMBitmapInstance>
+                                   </elements>
+                              </DOMFrame>
+                         </frames>
+                    </DOMLayer>
+                    <DOMLayer name="hpad" color="#00FFFF" parentLayerIndex="15" autoNamed="false">
+                         <frames>
+                              <DOMFrame index="0" keyMode="9728">
+                                   <elements>
+                                        <DOMBitmapInstance selected="true" libraryItemName="skin_source2.psd Asset/hpad/hpad">
+                                             <matrix>
+                                                  <Matrix tx="53" ty="227"/>
+                                             </matrix>
+                                        </DOMBitmapInstance>
+                                   </elements>
+                              </DOMFrame>
+                         </frames>
+                    </DOMLayer>
+                    <DOMLayer name="hpad_0" color="#FF4F4F" parentLayerIndex="15" autoNamed="false">
+                         <frames>
+                              <DOMFrame index="0" keyMode="9728">
+                                   <elements>
+                                        <DOMBitmapInstance selected="true" libraryItemName="skin_source2.psd Asset/hpad/hpad_0">
+                                             <matrix>
+                                                  <Matrix tx="53" ty="227"/>
+                                             </matrix>
+                                        </DOMBitmapInstance>
+                                   </elements>
+                              </DOMFrame>
+                         </frames>
+                    </DOMLayer>
+                    <DOMLayer name="hpad_1" color="#669900" parentLayerIndex="15" autoNamed="false">
+                         <frames>
+                              <DOMFrame index="0" keyMode="9728">
+                                   <elements>
+                                        <DOMBitmapInstance selected="true" libraryItemName="skin_source2.psd Asset/hpad/hpad_1">
+                                             <matrix>
+                                                  <Matrix tx="53" ty="227"/>
+                                             </matrix>
+                                        </DOMBitmapInstance>
+                                   </elements>
+                              </DOMFrame>
+                         </frames>
+                    </DOMLayer>
+                    <DOMLayer name="dpad" color="#FF800A" autoNamed="false" layerType="folder"/>
+                    <DOMLayer name="_black_dpad" color="#009999" parentLayerIndex="20" autoNamed="false">
+                         <frames>
+                              <DOMFrame index="0" keyMode="9728">
+                                   <elements>
+                                        <DOMBitmapInstance selected="true" libraryItemName="skin_source2.psd Asset/dpad/_black_dpad">
+                                             <matrix>
+                                                  <Matrix tx="56" ty="195"/>
+                                             </matrix>
+                                        </DOMBitmapInstance>
+                                   </elements>
+                              </DOMFrame>
+                         </frames>
+                    </DOMLayer>
+                    <DOMLayer name="dpad" color="#FF4FFF" parentLayerIndex="20" autoNamed="false">
+                         <frames>
+                              <DOMFrame index="0" keyMode="9728">
+                                   <elements>
+                                        <DOMBitmapInstance selected="true" libraryItemName="skin_source2.psd Asset/dpad/dpad">
+                                             <matrix>
+                                                  <Matrix tx="53" ty="192"/>
+                                             </matrix>
+                                        </DOMBitmapInstance>
+                                   </elements>
+                              </DOMFrame>
+                         </frames>
+                    </DOMLayer>
+                    <DOMLayer name="dpad_0" color="#FF800A" parentLayerIndex="20" autoNamed="false">
+                         <frames>
+                              <DOMFrame index="0" keyMode="9728">
+                                   <elements>
+                                        <DOMBitmapInstance selected="true" libraryItemName="skin_source2.psd Asset/dpad/dpad_0">
+                                             <matrix>
+                                                  <Matrix tx="53" ty="192"/>
+                                             </matrix>
+                                        </DOMBitmapInstance>
+                                   </elements>
+                              </DOMFrame>
+                         </frames>
+                    </DOMLayer>
+                    <DOMLayer name="dpad_1" color="#9933CC" parentLayerIndex="20" autoNamed="false">
+                         <frames>
+                              <DOMFrame index="0" keyMode="9728">
+                                   <elements>
+                                        <DOMBitmapInstance selected="true" libraryItemName="skin_source2.psd Asset/dpad/dpad_1">
+                                             <matrix>
+                                                  <Matrix tx="53" ty="192"/>
+                                             </matrix>
+                                        </DOMBitmapInstance>
+                                   </elements>
+                              </DOMFrame>
+                         </frames>
+                    </DOMLayer>
+                    <DOMLayer name="dpad_2" color="#00FFFF" parentLayerIndex="20" autoNamed="false">
+                         <frames>
+                              <DOMFrame index="0" keyMode="9728">
+                                   <elements>
+                                        <DOMBitmapInstance selected="true" libraryItemName="skin_source2.psd Asset/dpad/dpad_2">
+                                             <matrix>
+                                                  <Matrix tx="53" ty="192"/>
+                                             </matrix>
+                                        </DOMBitmapInstance>
+                                   </elements>
+                              </DOMFrame>
+                         </frames>
+                    </DOMLayer>
+                    <DOMLayer name="dpad_3" color="#FF4F4F" parentLayerIndex="20" autoNamed="false">
+                         <frames>
+                              <DOMFrame index="0" keyMode="9728">
+                                   <elements>
+                                        <DOMBitmapInstance selected="true" libraryItemName="skin_source2.psd Asset/dpad/dpad_3">
+                                             <matrix>
+                                                  <Matrix tx="53" ty="192"/>
+                                             </matrix>
+                                        </DOMBitmapInstance>
+                                   </elements>
+                              </DOMFrame>
+                         </frames>
+                    </DOMLayer>
+                    <DOMLayer name="dpad_4" color="#669900" parentLayerIndex="20" autoNamed="false">
+                         <frames>
+                              <DOMFrame index="0" keyMode="9728">
+                                   <elements>
+                                        <DOMBitmapInstance selected="true" libraryItemName="skin_source2.psd Asset/dpad/dpad_4">
+                                             <matrix>
+                                                  <Matrix tx="53" ty="192"/>
+                                             </matrix>
+                                        </DOMBitmapInstance>
+                                   </elements>
+                              </DOMFrame>
+                         </frames>
+                    </DOMLayer>
+                    <DOMLayer name="dpad_5" color="#FF0000" parentLayerIndex="20" autoNamed="false">
+                         <frames>
+                              <DOMFrame index="0" keyMode="9728">
+                                   <elements>
+                                        <DOMBitmapInstance selected="true" libraryItemName="skin_source2.psd Asset/dpad/dpad_5">
+                                             <matrix>
+                                                  <Matrix tx="53" ty="192"/>
+                                             </matrix>
+                                        </DOMBitmapInstance>
+                                   </elements>
+                              </DOMFrame>
+                         </frames>
+                    </DOMLayer>
+                    <DOMLayer name="dpad_6" color="#009999" parentLayerIndex="20" autoNamed="false">
+                         <frames>
+                              <DOMFrame index="0" keyMode="9728">
+                                   <elements>
+                                        <DOMBitmapInstance selected="true" libraryItemName="skin_source2.psd Asset/dpad/dpad_6">
+                                             <matrix>
+                                                  <Matrix tx="53" ty="192"/>
+                                             </matrix>
+                                        </DOMBitmapInstance>
+                                   </elements>
+                              </DOMFrame>
+                         </frames>
+                    </DOMLayer>
+                    <DOMLayer name="dpad_7" color="#FF4FFF" parentLayerIndex="20" autoNamed="false">
+                         <frames>
+                              <DOMFrame index="0" keyMode="9728">
+                                   <elements>
+                                        <DOMBitmapInstance selected="true" libraryItemName="skin_source2.psd Asset/dpad/dpad_7">
+                                             <matrix>
+                                                  <Matrix tx="53" ty="192"/>
+                                             </matrix>
+                                        </DOMBitmapInstance>
+                                   </elements>
+                              </DOMFrame>
+                         </frames>
+                    </DOMLayer>
+                    <DOMLayer name="pause button" color="#FF4F4F" autoNamed="false" layerType="folder"/>
+                    <DOMLayer name="pause" color="#9933CC" parentLayerIndex="31" autoNamed="false">
+                         <frames>
+                              <DOMFrame index="0" keyMode="9728">
+                                   <elements>
+                                        <DOMBitmapInstance selected="true" libraryItemName="skin_source2.psd Asset/pause button/pause">
+                                             <matrix>
+                                                  <Matrix tx="714" ty="75"/>
+                                             </matrix>
+                                        </DOMBitmapInstance>
+                                   </elements>
+                              </DOMFrame>
+                         </frames>
+                    </DOMLayer>
+                    <DOMLayer name="pause_down" color="#00FFFF" parentLayerIndex="31" autoNamed="false">
+                         <frames>
+                              <DOMFrame index="0" keyMode="9728">
+                                   <elements>
+                                        <DOMBitmapInstance selected="true" libraryItemName="skin_source2.psd Asset/pause button/pause_down">
+                                             <matrix>
+                                                  <Matrix tx="714" ty="75"/>
+                                             </matrix>
+                                        </DOMBitmapInstance>
+                                   </elements>
+                              </DOMFrame>
+                         </frames>
+                    </DOMLayer>
+                    <DOMLayer name="home button" color="#009999" autoNamed="false" layerType="folder"/>
+                    <DOMLayer name="home" color="#669900" parentLayerIndex="34" autoNamed="false">
+                         <frames>
+                              <DOMFrame index="0" keyMode="9728">
+                                   <elements>
+                                        <DOMBitmapInstance selected="true" libraryItemName="skin_source2.psd Asset/home button/home">
+                                             <matrix>
+                                                  <Matrix tx="31" ty="75"/>
+                                             </matrix>
+                                        </DOMBitmapInstance>
+                                   </elements>
+                              </DOMFrame>
+                         </frames>
+                    </DOMLayer>
+                    <DOMLayer name="home_down" color="#FF0000" parentLayerIndex="34" autoNamed="false">
+                         <frames>
+                              <DOMFrame index="0" keyMode="9728">
+                                   <elements>
+                                        <DOMBitmapInstance selected="true" libraryItemName="skin_source2.psd Asset/home button/home_down">
+                                             <matrix>
+                                                  <Matrix tx="31" ty="75"/>
+                                             </matrix>
+                                        </DOMBitmapInstance>
+                                   </elements>
+                              </DOMFrame>
+                         </frames>
+                    </DOMLayer>
+                    <DOMLayer name="Nitrome branding" color="#9933CC" autoNamed="false" layerType="folder"/>
+                    <DOMLayer name="nitrome_full" color="#FF4FFF" parentLayerIndex="37" autoNamed="false">
+                         <frames>
+                              <DOMFrame index="0" keyMode="9728">
+                                   <elements>
+                                        <DOMBitmapInstance selected="true" libraryItemName="skin_source2.psd Asset/Nitrome branding/nitrome_full">
+                                             <matrix>
+                                                  <Matrix tx="558" ty="77"/>
+                                             </matrix>
+                                        </DOMBitmapInstance>
+                                   </elements>
+                              </DOMFrame>
+                         </frames>
+                    </DOMLayer>
+                    <DOMLayer name="nitrome_small" color="#FF800A" parentLayerIndex="37" autoNamed="false">
+                         <frames>
+                              <DOMFrame index="0" keyMode="9728">
+                                   <elements>
+                                        <DOMBitmapInstance selected="true" libraryItemName="skin_source2.psd Asset/Nitrome branding/nitrome_small">
+                                             <matrix>
+                                                  <Matrix tx="665" ty="77"/>
+                                             </matrix>
+                                        </DOMBitmapInstance>
+                                   </elements>
+                              </DOMFrame>
+                         </frames>
+                    </DOMLayer>
+                    <DOMLayer name="big button" color="#FF0000" autoNamed="false" layerType="folder"/>
+                    <DOMLayer name="_black_big" color="#00FFFF" parentLayerIndex="40" autoNamed="false">
+                         <frames>
+                              <DOMFrame index="0" keyMode="9728">
+                                   <elements>
+                                        <DOMBitmapInstance selected="true" libraryItemName="skin_source2.psd Asset/big button/_black_big">
+                                             <matrix>
+                                                  <Matrix tx="651" ty="210"/>
+                                             </matrix>
+                                        </DOMBitmapInstance>
+                                   </elements>
+                              </DOMFrame>
+                         </frames>
+                    </DOMLayer>
+                    <DOMLayer name="big" color="#FF4F4F" parentLayerIndex="40" autoNamed="false">
+                         <frames>
+                              <DOMFrame index="0" keyMode="9728">
+                                   <elements>
+                                        <DOMBitmapInstance selected="true" libraryItemName="skin_source2.psd Asset/big button/big">
+                                             <matrix>
+                                                  <Matrix tx="648" ty="207"/>
+                                             </matrix>
+                                        </DOMBitmapInstance>
+                                   </elements>
+                              </DOMFrame>
+                         </frames>
+                    </DOMLayer>
+                    <DOMLayer name="big_down" color="#669900" parentLayerIndex="40" autoNamed="false">
+                         <frames>
+                              <DOMFrame index="0" keyMode="9728">
+                                   <elements>
+                                        <DOMBitmapInstance selected="true" libraryItemName="skin_source2.psd Asset/big button/big_down">
+                                             <matrix>
+                                                  <Matrix tx="648" ty="207"/>
+                                             </matrix>
+                                        </DOMBitmapInstance>
+                                   </elements>
+                              </DOMFrame>
+                         </frames>
+                    </DOMLayer>
+                    <DOMLayer name="small button" color="#9933CC" autoNamed="false" layerType="folder"/>
+                    <DOMLayer name="_black_small" color="#009999" parentLayerIndex="44" autoNamed="false">
+                         <frames>
+                              <DOMFrame index="0" keyMode="9728">
+                                   <elements>
+                                        <DOMBitmapInstance selected="true" libraryItemName="skin_source2.psd Asset/small button/_black_small">
+                                             <matrix>
+                                                  <Matrix tx="623" ty="242"/>
+                                             </matrix>
+                                        </DOMBitmapInstance>
+                                   </elements>
+                              </DOMFrame>
+                         </frames>
+                    </DOMLayer>
+                    <DOMLayer name="small" color="#FF4FFF" parentLayerIndex="44" autoNamed="false">
+                         <frames>
+                              <DOMFrame index="0" keyMode="9728">
+                                   <elements>
+                                        <DOMBitmapInstance selected="true" libraryItemName="skin_source2.psd Asset/small button/small">
+                                             <matrix>
+                                                  <Matrix tx="620" ty="239"/>
+                                             </matrix>
+                                        </DOMBitmapInstance>
+                                   </elements>
+                              </DOMFrame>
+                         </frames>
+                    </DOMLayer>
+                    <DOMLayer name="small_down" color="#FF800A" parentLayerIndex="44" autoNamed="false">
+                         <frames>
+                              <DOMFrame index="0" keyMode="9728">
+                                   <elements>
+                                        <DOMBitmapInstance selected="true" libraryItemName="skin_source2.psd Asset/small button/small_down">
+                                             <matrix>
+                                                  <Matrix tx="620" ty="239"/>
+                                             </matrix>
+                                        </DOMBitmapInstance>
+                                   </elements>
+                              </DOMFrame>
+                         </frames>
+                    </DOMLayer>
+                    <DOMLayer name="Layer_1" color="#00FFFF">
+                         <frames>
+                              <DOMFrame index="0" keyMode="9728">
+                                   <elements/>
+                              </DOMFrame>
+                         </frames>
+                    </DOMLayer>
+               </layers>
+          </DOMTimeline>
+     </timelines>
+     <scripts/>
+     <PrinterSettings platform="macintosh"/>
+     <publishHistory/>
+</DOMDocument>
