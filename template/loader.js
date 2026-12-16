@@ -302,13 +302,18 @@ var Loader = (function () {
 
 	const isMobile = /Mobi|Android/i.test(navigator.userAgent);
 
-	// animated preloader shown over the splash (config.preloader), css in game_template.html
+	// animated preloader shown over the splash (config.preloader), css in preloader/preloader.css
 	function createPreloader(options) {
 		const path = "assets/preloader/";
 		const siteId = 3;
+
+		const css = document.createElement("link");
+		css.rel = "stylesheet";
+		css.href = path + "preloader.css";
+		document.head.appendChild(css);
 		let progress = 0;
 
-		const holder = createElement("div", document.body, "preloader");
+		const holder = createElement("div", document.body);
 		holder.id = "preloader";
 		const content = createElement("div", holder, "preloader__content");
 
@@ -343,7 +348,8 @@ var Loader = (function () {
 						icon.src = `https://img.poki.com/cdn-cgi/image/width=50,height=50,fit=cover/${data.image.path.split("/")[0]}.png`;
 					if (options.gameTitle)
 						title.innerText = data.title;
-				});
+				})
+				.catch(() => {});
 		}
 
 		const onResize = () => {
@@ -401,7 +407,8 @@ var Loader = (function () {
 
 	function createElement(type, parent, className) {
 		const element = document.createElement(type);
-		element.className = className;
+		if (className)
+			element.className = className;
 		parent.appendChild(element);
 		return element;
 	}
@@ -438,6 +445,13 @@ var Loader = (function () {
 	let fillLine = undefined;
 	let preloader = undefined;
 
+	let __config = undefined;
+	let __splash = undefined;
+	let __loading = undefined;
+	let __pr__root = undefined;
+	let __pr__line = undefined;
+	let handleResize = undefined;
+
 	// fades the splash out when splashFade is set, otherwise hides it straight away
 	function hideSplash() {
 		if (!__config.splashFade) {
@@ -453,12 +467,6 @@ var Loader = (function () {
 			__splash.style.visibility = "hidden";
 		}, __config.splashFade * 1000);
 	}
-	let __config = undefined;
-	let __splash = undefined;
-	let __loading = undefined;
-	let __pr__root = undefined;
-	let __pr__line = undefined;
-	let handleResize = undefined;
 
 	window["setStageDimensions"]=function(x, y, w, h){
 		__config.x=x;
