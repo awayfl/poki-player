@@ -49,3 +49,37 @@ To run a preview of your SWFs, start up the webpack development server:
 npm start
 ```
 Once compilation is complete, you can view your SWFs through the links at http://localhost. Updating SWFs or any files in  `/src` will auto-reload the browser. However, any changes to `pokiGame.config.js` will require a restart.
+
+## Optional preloader features ##
+These are all off by default, so existing projects are unchanged. Enable them per project (or per `fileconfigs` entry) in `pokiGame.config.js`:
+
+```javascript
+rt_preloader: {                 // animated preloader (doors, car and progress map) shown over the splash
+    gameSlug: "bad-ice-cream",  // poki game slug used to fetch the icon and title from poki servers
+    gameIcon: true,             // show the game icon from poki servers
+    gameTitle: true,            // show the game title from poki servers
+},
+rt_bumpers: "assets/poki-nitrome_border.png", // desktop page background image (add the file to `assets`)
+rt_splashFit: "contain",        // css background-size of the splash image (template default is "cover")
+rt_splashFade: 0.5,             // splash fade-out time in seconds
+```
+
+The preloader images live in `template/preloader` and are only copied to the build when `rt_preloader` is set.
+
+## Touch controls skin ##
+`skin/skin-controller.png` and `skin/skin-controller.json` are a sprite skin for the `@awayjs/arcade` touch controls (source files in `skin/src`, not published to npm). Poki-player only supplies the files; a project includes them by listing them in `assets` and pointing the arcade `skin` option at them:
+
+```javascript
+assets: [
+    "node_modules/@awayfl/poki-player/skin/skin-controller.json",
+    "node_modules/@awayfl/poki-player/skin/skin-controller.png",
+],
+fileconfigs: [{
+    rt_arcade: {
+        skin: "assets/skin-controller",
+        frameLayout: true, // optional square frame layout with edge sprites
+        // ...
+    },
+    // ...
+}],
+```

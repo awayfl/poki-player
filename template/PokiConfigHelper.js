@@ -266,6 +266,16 @@ const processConfig = (config, rootPath, CopyWebPackPlugin, HTMLWebPackPlugin, B
 			}));
 		}
 
+		//	optional copy preloader images:
+
+		if (configForHTML.preloader) {
+			plugins.push(new CopyWebPackPlugin({
+				patterns: [
+					{ from: path.join(__dirname, "preloader"), to: outputPath + "assets/preloader" },
+				],
+			}));
+		}
+
 		// create/prepare config props needed for runtime
 
 		configForHTML.binary = [];

@@ -300,7 +300,144 @@ var Loader = (function () {
 		});
 	}
 
+	const isMobile = /Mobi|Android/i.test(navigator.userAgent);
+
+	// animated preloader shown over the splash (config.preloader), css in game_template.html
+	function createPreloader(options) {
+		const path = "assets/preloader/";
+		const size = 550;
+		const siteId = 3;
+		let progress = 0;
+
+		const holder = createElement("div", document.body, "preloader");
+		holder.id = "preloader";
+		const content = createElement("div", holder, "preloader__content");
+
+		createImage(path + "door-top.png", content, "preloader__door-top");
+		createImage(path + "door-bottom.png", content, "preloader__door-bottom");
+		const car = createImage(path + "loader-car.gif", content, "preloader__car");
+		const logo = createImage(path + "logo.gif", content, "preloader__logo");
+		logo.onload = () => freezeImage(logo);
+
+		// game icon from poki servers
+		let icon;
+		if (options.gameIcon) {
+			const thumbHolder = createElement("div", content, "preloader__thumb-holder");
+			const thumb = createElement("div", thumbHolder, "preloader__thumb");
+			createImage(path + "thumb.png", thumb, "preloader__thumb-frame");
+			icon = createImage("", thumb, "preloader__icon");
+			createImage(path + "thumb-white.png", thumb, "preloader__thumb-white");
+		}
+
+		const flagHolder = createElement("div", content, "preloader__flag");
+		const flag = createElement("div", flagHolder, "preloader__flag-inner");
+		createImage(path + "flag.png", flag, "preloader__flag-image");
+		const mapCar = createImage(path + "map-car.gif", flag, "preloader__map-car");
+		const title = createElement("span", flag, "preloader__title");
+
+		// game icon and title from poki servers
+		if (options.gameIcon || options.gameTitle) {
+			fetch(`https://api.poki.com/game/${options.gameSlug}?site=${siteId}`)
+				.then(response => response.json())
+				.then(data => {
+					if (icon)
+						icon.src = `https://img.poki.com/cdn-cgi/image/width=50,height=50,fit=cover/${data.image.path.split("/")[0]}.png`;
+					if (options.gameTitle)
+						title.innerText = data.title;
+				});
+		}
+
+		const onResize = () => {
+			const scale = Math.min(window.innerWidth, window.innerHeight) / 540;
+			holder.style.transform = `scale(${scale}) translate(-50%, -50%)`;
+			title.style.transform = `scale(${1 / scale}) translate(-50%, -50%)`;
+		};
+		window.addEventListener("resize", onResize);
+		onResize();
+
+		const setProgress = (value) => {
+			progress = Math.max(0, Math.min(1, value));
+			mapCar.style.left = (progress * 91.5).toFixed(2) + "%";
+			if (progress === 1) {
+				freezeImage(car);
+				freezeImage(mapCar);
+			}
+		};
+
+		// opens the doors then removes the preloader
+		const finish = () => {
+			playImage(logo, 600);
+			content.classList.add("preloader--complete");
+			setTimeout(() => {
+				window.removeEventListener("resize", onResize);
+				holder.remove();
+			}, 1700);
+		};
+
+		return {
+			setProgress: setProgress,
+
+			// moves the car to the end before finishing
+			complete: () => {
+				if (progress >= 1) {
+					finish();
+					return;
+				}
+				const interval = setInterval(() => {
+					setProgress(progress + 0.02);
+					if (progress >= 1) {
+						clearInterval(interval);
+						finish();
+					}
+				}, 50);
+			},
+
+			// centre on the stage area
+			setCenter: (x, y) => {
+				holder.style.left = `${x}px`;
+				holder.style.top = `${y}px`;
+			},
+		};
+	}
+
+	function createElement(type, parent, className) {
+		const element = document.createElement(type);
+		element.className = className;
+		parent.appendChild(element);
+		return element;
+	}
+
+	function createImage(src, parent, className) {
+		const image = createElement("img", parent, className);
+		image.src = src;
+		return image;
+	}
+
+	// stops a gif on its current frame
+	function freezeImage(image) {
+		if (!image.paused) {
+			const canvas = document.createElement("canvas");
+			canvas.width = image.width;
+			canvas.height = image.height;
+			canvas.getContext("2d").drawImage(image, 0, 0);
+			image.playSrc = image.src;
+			image.src = canvas.toDataURL();
+			image.onload = null;
+		}
+		image.paused = true;
+	}
+
+	// restarts a frozen gif, freezing again after stopAt ms
+	function playImage(image, stopAt) {
+		if (image.paused) {
+			image.src = image.playSrc;
+			image.paused = false;
+			setTimeout(() => freezeImage(image), stopAt);
+		}
+	}
+
 	let fillLine = undefined;
+	let preloader = undefined;
 	let __config = undefined;
 	let __splash = undefined;
 	let __loading = undefined;
@@ -339,6 +476,7 @@ var Loader = (function () {
 
 		createReporter(function (fill) {
 			fillLine(fill);
+			preloader && preloader.setProgress(fill);
 			// rereport
 			progressEvent(fill);
 		}, [loadReporter, avmReporter])
@@ -346,6 +484,7 @@ var Loader = (function () {
 		const complete = f => {
 			// rereport			
 			completeEvent(f);
+			preloader && preloader.complete();
 
 			const st_conf = __config.start;
 			if (st_conf) {
@@ -452,6 +591,24 @@ var Loader = (function () {
 			visibility: "visible",
 		});
 
+		if (config.splashFit)
+			splash.style.backgroundSize = config.splashFit;
+
+		if (config.splashFade)
+			splash.style.transition = `opacity ${config.splashFade}s`;
+
+		// desktop page background
+		if (config.bumpers && !isMobile) {
+			Object.assign(body.style, {
+				backgroundImage: `url(${config.bumpers})`,
+				backgroundSize: "cover",
+				backgroundPosition: "center",
+			});
+		}
+
+		if (config.preloader)
+			preloader = createPreloader(config.preloader);
+
 		const ldg_conf = config.loading;
 
 		if (ldg_conf) {
@@ -520,6 +677,8 @@ var Loader = (function () {
 				left: `${rx}px`,
 				top: `${ry}px`,
 			});
+
+			preloader && preloader.setCenter(rx + rw / 2, ry + rh / 2);
 		};
 
 		window.addEventListener("resize", handleResize);
