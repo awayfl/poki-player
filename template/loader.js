@@ -305,7 +305,6 @@ var Loader = (function () {
 	// animated preloader shown over the splash (config.preloader), css in game_template.html
 	function createPreloader(options) {
 		const path = "assets/preloader/";
-		const size = 550;
 		const siteId = 3;
 		let progress = 0;
 
@@ -438,6 +437,22 @@ var Loader = (function () {
 
 	let fillLine = undefined;
 	let preloader = undefined;
+
+	// fades the splash out when splashFade is set, otherwise hides it straight away
+	function hideSplash() {
+		if (!__config.splashFade) {
+			Object.assign(__splash.style, {
+				visibility: "hidden",
+				opacity: 0,
+			});
+			return;
+		}
+
+		__splash.style.opacity = 0;
+		window.setTimeout(() => {
+			__splash.style.visibility = "hidden";
+		}, __config.splashFade * 1000);
+	}
 	let __config = undefined;
 	let __splash = undefined;
 	let __loading = undefined;
@@ -506,10 +521,7 @@ var Loader = (function () {
 				let onClick = (e) => {
 					__loading.removeEventListener("click", onClick);
 					__loading.removeEventListener("touchend", onClick);
-					Object.assign(__splash.style, {
-						visibility: "hidden",
-						opacity: 0,
-					});
+					hideSplash();
 					if (!f)
 						throw ("PokiPlayer did not send a callback for starting game");
 					f();					
@@ -524,10 +536,7 @@ var Loader = (function () {
 			else {
 				// 	no start image. 
 				//	game will be started automatically
-				Object.assign(__splash.style, {
-					visibility: "hidden",
-					opacity: 0,
-				});
+				hideSplash();
 				// use Timeout, so css transition can complete first
 				window.setTimeout(()=>{					
 					window.removeEventListener("resize", handleResize);
